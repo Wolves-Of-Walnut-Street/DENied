@@ -203,9 +203,3 @@ and mistakes get caught while you type. when you add or change code:
 - **thermal sensor can't be read, or the room never holds still for a minute**: also written to the dashboard
   log, once per problem
 - the thermal motion settings (`MOTION_THRESHOLD_C`, `MIN_PIXELS_CHANGED` in `thermal.py`) were tuned on the real sensor
-
-## status
-
-- the rfid reader (both `mfrc522.py` and `rfid.py`), the new events and the cleanup code are written but have not been tested on the pi yet
-- add/remove card events are logged but don't flash the led yet
-- the thermal and camera timing/thresholds are tested against fake sensors only. the real numbers (jitter, how fast yolo runs, how long the webcam takes to open) need checking on the pi
