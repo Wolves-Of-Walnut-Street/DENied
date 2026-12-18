@@ -7,3 +7,9 @@ schedule.json
 src/cards.json*
 *.tmp
 detection.jpg
+server/server.json*
+clips/
+server/clips/
+helper/.venv/
+helper/models/
+helper/ollama.log
